@@ -1,63 +1,35 @@
-<h1 align="center">
-  Hi, I'm Hari 👋
-</h1>
+# Hari L
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=500&color=00FFAA&center=true&vCenter=true&width=700&lines=AI+%2B+Real+World;Systems-focused+Engineer;Mechanical+%2B+AI+%2B+Problem+Solving;Building+beyond+my+domain+🚀" />
-</p>
+**Mechanical engineering student at Saveetha Engineering College · Tamil Nadu, India**
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2&section=header" width="700"/>
-</p>
+[Portfolio](https://defaulte-r.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/haril2019/) · [Email](mailto:harilogesh2019@gmail.com)
 
----
+I work on vehicle design, robotics simulation, and open-source engineering software. I like starting with a physical question, working out the expected result, and turning it into a test.
 
-### ⚙️ Tech Stack
+One example came from Gazebo. Can a robot turn in place while its odometry reports zero rotation? At a wheel speed of just **1.2 mm/s**, I reproduced exactly that. My [swerve drive pull request](https://github.com/gazebosim/gz-math/pull/958) shows the calculation, the regression test, and the proposed fix.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=00FFAA" />
-  <img src="https://img.shields.io/badge/C++-111111?style=for-the-badge&logo=c%2B%2B&logoColor=00FFAA" />
-  <img src="https://img.shields.io/badge/Rust-111111?style=for-the-badge&logo=rust&logoColor=00FFAA" />
-  <img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=00FFAA" />
-</p>
+## Selected open-source contributions
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=00FFAA" />
-  <img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=00FFAA" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-111111?style=for-the-badge&logo=githubactions&logoColor=00FFAA" />
-</p>
+| Project | What I worked on |
+| --- | --- |
+| **Gazebo** | [Preventing duplicate timestamps from changing wheel odometry](https://github.com/gazebosim/gz-math/pull/952) and [consistent angle comparisons](https://github.com/gazebosim/gz-math/pull/959) |
+| **SymPy** | [Order-dependent torsional deflection in 3D beams](https://github.com/sympy/sympy/pull/32135) and [removing loads at shared positions on arches](https://github.com/sympy/sympy/pull/32136) |
+| **LibreCAD** | [Resizable directory and preview panes in the Library Browser](https://github.com/LibreCAD/LibreCAD/pull/3437) · Merged |
+| **GRASS GIS** | [Handling singular matrices during 3D terrain rotation](https://github.com/OSGeo/grass/pull/8558) |
+| **Dora** | [Including the Husky robot’s MuJoCo model in Python wheels](https://github.com/dora-rs/dora-hub/pull/129) |
 
----
+[All pull requests ↗](https://github.com/pulls?q=is%3Apr+author%3ADEFAULTE-R+sort%3Aupdated-desc)
 
-### 📊 GitHub Stats
+## Engineering projects
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DEFAULTE-R&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DEFAULTE-R&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
+**SAEISS BAJA 2027 · Design and simulation lead**  
+I lead chassis design and structural analysis for our off-road vehicle. I use finite element analysis to compare roll cage tube sizes under frontal, side, rollover, and torsional loads.
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DEFAULTE-R&theme=react-dark&hide_border=true&area=true" width="90%"/>
-</p>
+**SENTINEL · LTTS TECHgium**  
+My team is developing a retrofit monitoring system for rotating machinery. We’re combining vibration, temperature, motor current, and shaft speed to distinguish developing faults from normal changes in operating conditions.
 
----
+## Tools and credentials
 
-### 🌐 Connect
-
-<p align="center">
-  <a href="https://linkedin.com/in/haril2019">
-    <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=00FFAA" />
-  </a>
-  <a href="mailto:harilogesh2019@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-111111?style=for-the-badge&logo=gmail&logoColor=00FFAA" />
-  </a>
-  <a href="https://github.com/DEFAULTE-R">
-    <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=00FFAA" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=DEFAULTE-R&label=Profile%20Views&color=00FFAA&style=flat-square" />
-</p>
+- **Software** — C++, Python, CMake, GoogleTest, Git, Linux
+- **Design and analysis** — PTC Creo, Autodesk Fusion, SOLIDWORKS, Ansys Mechanical
+- **Certifications** — SOLIDWORKS Design Associate (CSWA) and Simulation Associate (CSWA-S)
