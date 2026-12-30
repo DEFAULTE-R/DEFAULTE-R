@@ -1,8 +1,8 @@
-# Hari L
+![Hari L • Mechanical Engineering, Robotics and Computational Mechanics](profile/header.svg)
 
-**Mechanical engineering student at Saveetha Engineering College · Tamil Nadu, India**
+[![Portfolio](profile/portfolio.svg)](https://defaulte-r.github.io/portfolio/)  [![LinkedIn](profile/linkedin.svg)](https://www.linkedin.com/in/haril2019/)  [![Email](profile/email.svg)](mailto:harilogesh2019@gmail.com)
 
-[Portfolio](https://defaulte-r.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/haril2019/) · [Email](mailto:harilogesh2019@gmail.com)
+**Mechanical engineering student at Saveetha Engineering College, Tamil Nadu.**
 
 I work on vehicle design, robotics simulation, and open-source engineering software. I like starting with a physical question, working out the expected result, and turning it into a test.
 
@@ -18,6 +18,8 @@ One example came from Gazebo. Can a robot turn in place while its odometry repor
 | **GRASS GIS** | [Handling singular matrices during 3D terrain rotation](https://github.com/OSGeo/grass/pull/8558) |
 | **Dora** | [Including the Husky robot’s MuJoCo model in Python wheels](https://github.com/dora-rs/dora-hub/pull/129) |
 
+![25 public pull requests across 10 repositories, January 1 to December 30, 2026. Monthly bars and daily activity.](profile/activity.svg)
+
 [All pull requests ↗](https://github.com/pulls?q=is%3Apr+author%3ADEFAULTE-R+sort%3Aupdated-desc)
 
 ## Engineering projects
@@ -29,6 +31,8 @@ I lead chassis design and structural analysis for our off-road vehicle. I use fi
 My team is developing a retrofit monitoring system for rotating machinery. We’re combining vibration, temperature, motor current, and shaft speed to distinguish developing faults from normal changes in operating conditions.
 
 ## Tools and credentials
+
+![C++, Python, Rust, Linux, SOLIDWORKS and Ansys](profile/tools.svg)
 
 - **Software** — C++, Python, CMake, GoogleTest, Git, Linux
 - **Design and analysis** — PTC Creo, Autodesk Fusion, SOLIDWORKS, Ansys Mechanical
