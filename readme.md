@@ -25,6 +25,7 @@ One example came from Gazebo. Can a robot turn in place while its odometry repor
 
 | Repository / PR | Contribution | Status | Updated (UTC) |
 | --- | --- | --- | --- |
+| [gazebosim/gz-math#969](https://github.com/gazebosim/gz-math/pull/969) | Fix floating-point cancellation in submerged volume calculations | Open | 2026-12-31 |
 | [gazebosim/gz-sim#4535](https://github.com/gazebosim/gz-sim/pull/4535) | Fix TrackedVehicle odometry after simulation time rewind | Open | 2026-12-31 |
 | [gazebosim/gz-math#958](https://github.com/gazebosim/gz-math/pull/958) | Preserve slow rotation in SwerveDriveOdometry | Open | 2026-12-31 |
 | [gazebosim/gz-math#959](https://github.com/gazebosim/gz-math/pull/959) | Use consistent equality tolerance for Angle inclusive comparisons | Open | 2026-12-31 |
@@ -32,7 +33,6 @@ One example came from Gazebo. Can a robot turn in place while its odometry repor
 | [gazebosim/gz-math#952](https://github.com/gazebosim/gz-math/pull/952) | Prevent duplicate timestamps from modifying drive odometry state | Merged | 2026-12-30 |
 | [sympy/sympy#32136](https://github.com/sympy/sympy/pull/32136) | physics.continuum\_mechanics: Preserve shared load positions in Arch.remove\_load | Open | 2026-12-30 |
 | [sympy/sympy#32135](https://github.com/sympy/sympy/pull/32135) | physics.continuum\_mechanics: Fix order-dependent torsional deflection in Beam3D | Open | 2026-12-30 |
-| [sympy/sympy#32130](https://github.com/sympy/sympy/pull/32130) | physics.units: Share get\_dimensional\_expr between dimension and unit systems | Open | 2026-12-30 |
 
 <!-- pr-activity:end -->
 
