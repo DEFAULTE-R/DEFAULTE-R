@@ -25,7 +25,7 @@ One example came from Gazebo. Can a robot turn in place while its odometry repor
 
 | Repository / PR | Contribution | Status | Updated (UTC) |
 | --- | --- | --- | --- |
-| [gazebosim/gz-math#969](https://github.com/gazebosim/gz-math/pull/969) | Fix floating-point cancellation in submerged volume calculations | Open | 2026-12-31 |
+| [gazebosim/gz-math#969](https://github.com/gazebosim/gz-math/pull/969) | Fix floating-point cancellation in submerged volume calculations | Open | 2027-01-01 |
 | [gazebosim/gz-sim#4535](https://github.com/gazebosim/gz-sim/pull/4535) | Fix TrackedVehicle odometry after simulation time rewind | Open | 2026-12-31 |
 | [gazebosim/gz-math#958](https://github.com/gazebosim/gz-math/pull/958) | Preserve slow rotation in SwerveDriveOdometry | Open | 2026-12-31 |
 | [gazebosim/gz-math#959](https://github.com/gazebosim/gz-math/pull/959) | Use consistent equality tolerance for Angle inclusive comparisons | Open | 2026-12-31 |
