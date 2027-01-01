@@ -25,10 +25,10 @@ One example came from Gazebo. Can a robot turn in place while its odometry repor
 
 | Repository / PR | Contribution | Status | Updated (UTC) |
 | --- | --- | --- | --- |
-| [gazebosim/gz-math#969](https://github.com/gazebosim/gz-math/pull/969) | Fix floating-point cancellation in submerged volume calculations | Open | 2027-01-01 |
+| [gazebosim/gz-math#958](https://github.com/gazebosim/gz-math/pull/958) | Preserve slow rotation in SwerveDriveOdometry | Open | 2027-01-01 |
+| [gazebosim/gz-math#959](https://github.com/gazebosim/gz-math/pull/959) | Use consistent equality tolerance for Angle inclusive comparisons | Merged | 2027-01-01 |
+| [gazebosim/gz-math#969](https://github.com/gazebosim/gz-math/pull/969) | Fix floating-point cancellation in submerged volume calculations | Merged | 2027-01-01 |
 | [gazebosim/gz-sim#4535](https://github.com/gazebosim/gz-sim/pull/4535) | Fix TrackedVehicle odometry after simulation time rewind | Open | 2026-12-31 |
-| [gazebosim/gz-math#958](https://github.com/gazebosim/gz-math/pull/958) | Preserve slow rotation in SwerveDriveOdometry | Open | 2026-12-31 |
-| [gazebosim/gz-math#959](https://github.com/gazebosim/gz-math/pull/959) | Use consistent equality tolerance for Angle inclusive comparisons | Open | 2026-12-31 |
 | [su2code/SU2#3197](https://github.com/su2code/SU2/pull/3197) | Reject unsupported MARKER\_SHROUD usage in rigidly moving fluid zones | Closed | 2026-12-31 |
 | [gazebosim/gz-math#952](https://github.com/gazebosim/gz-math/pull/952) | Prevent duplicate timestamps from modifying drive odometry state | Merged | 2026-12-30 |
 | [sympy/sympy#32136](https://github.com/sympy/sympy/pull/32136) | physics.continuum\_mechanics: Preserve shared load positions in Arch.remove\_load | Open | 2026-12-30 |
