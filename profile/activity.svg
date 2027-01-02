@@ -3,7 +3,7 @@
 <desc id="desc">Rolling 365 days of public pull requests, counted by creation date and current status.</desc>
 <rect width="1080" height="360" fill="#081829" rx="18"/>
 <text x="40" y="40" font-size="17" fill="#74e4ee" text-anchor="start" letter-spacing="2">PUBLIC PULL REQUESTS</text>
-<text x="1040" y="40" font-size="16" fill="#a3bed2" text-anchor="end" >02 JAN 2026 – 01 JAN 2027 / UTC</text>
+<text x="1040" y="40" font-size="16" fill="#a3bed2" text-anchor="end" >03 JAN 2026 – 02 JAN 2027 / UTC</text>
 <text x="40" y="112" font-size="62" fill="#ffffff" text-anchor="start" font-weight="bold">28</text>
 <text x="40" y="140" font-size="19" fill="#73e3ef" text-anchor="start" >pull requests</text>
 <text x="210" y="112" font-size="62" fill="#ffffff" text-anchor="start" font-weight="bold">11</text>
@@ -43,7 +43,6 @@
 <rect x="986.5" y="150.0" width="34.0" height="1.0" fill="#53d8ed" rx="2"/>
 <text x="1003.5" y="174" font-size="13" fill="#a3bed2" text-anchor="middle" >Jan</text>
 <text x="40" y="204" font-size="13" fill="#a3bed2" text-anchor="start" >Pull requests opened per day • Monday to Sunday</text>
-<rect x="40.0" y="275" width="13" height="12" rx="2" fill="#16334a"><title>2026-01-02: 0 PRs opened</title></rect>
 <rect x="40.0" y="290" width="13" height="12" rx="2" fill="#16334a"><title>2026-01-03: 0 PRs opened</title></rect>
 <rect x="40.0" y="305" width="13" height="12" rx="2" fill="#16334a"><title>2026-01-04: 0 PRs opened</title></rect>
 <rect x="58.9" y="215" width="13" height="12" rx="2" fill="#16334a"><title>2026-01-05: 0 PRs opened</title></rect>
@@ -408,6 +407,7 @@
 <rect x="1021.1" y="245" width="13" height="12" rx="2" fill="#bbf7ff"><title>2026-12-30: 9 PRs opened</title></rect>
 <rect x="1021.1" y="260" width="13" height="12" rx="2" fill="#56deee"><title>2026-12-31: 2 PRs opened</title></rect>
 <rect x="1021.1" y="275" width="13" height="12" rx="2" fill="#16334a"><title>2027-01-01: 0 PRs opened</title></rect>
+<rect x="1021.1" y="290" width="13" height="12" rx="2" fill="#16334a"><title>2027-01-02: 0 PRs opened</title></rect>
 <text x="40" y="339" font-size="13" fill="#a3bed2" text-anchor="start" >Rolling 365 days • public GitHub PRs, including own repositories</text>
 <text x="1040" y="339" font-size="13" fill="#a3bed2" text-anchor="end" >Current statuses • dates in UTC</text>
 </svg>
